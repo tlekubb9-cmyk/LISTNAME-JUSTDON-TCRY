@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Member List - Dark Maroon Theme</title>
+</head>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;700&display=swap');
+
+    * {
+        box-sizing: border-box;
+        font-family: 'Sarabun', sans-serif;
+    }
+
+    body {
+        background-color: #0d0d0d;
+        /* ใส่รูปแบนเนอร์เป็นพื้นหลังหลัก */
+        background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), 
+                          url('https://media.discordapp.net/attachments/1492851452937375828/1501910527817945268/static_3.png?ex=69fdcaad&is=69fc792d&hm=4aa04307f04c0153b04b582e3807b9e345f9ab6b133f1ecdf1fe010e09ee6934&');
+        background-attachment: fixed;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        margin: 0;
+        padding: 50px 20px;
+        color: #ffffff;
+    }
+
+    .container {
+        max-width: 1100px;
+        margin: auto;
+    }
+
+    .category-title {
+        color: #a30000; 
+        border-left: 8px solid #800000;
+        padding-left: 15px;
+        margin: 40px 0 25px 0;
+        font-size: 2rem;
+        text-transform: uppercase;
+        text-shadow: 0 0 15px rgba(163, 0, 0, 0.6);
+    }
+
+    .list-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+        gap: 25px;
+    }
+
+    /* ปรับการ์ดให้โปร่งแสงและเบลอพื้นหลัง */
+    .card {
+        background: rgba(22, 22, 22, 0.8) !important;
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px); /* สำหรับ Safari */
+        border-radius: 15px;
+        overflow: hidden;
+        text-align: center;
+        border: 1px solid rgba(255, 255, 255, 0.1) !important;
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 10px 30px rgba(163, 0, 0, 0.5);
+    }
+
+    .card-content { padding: 30px 15px; }
+
+    .card img {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        border: 3px solid #800000;
+        margin-bottom: 15px;
+        object-fit: cover;
+    }
+
+    .role-badge {
+        display: inline-block;
+        margin-top: 15px;
+        padding: 6px 16px;
+        border-radius: 6px;
+        background-color: #800000;
+        color: #fff;
+        font-weight: bold;
+        font-size: 0.7rem;
+    }
+</style>
+<body>
+
+<div class="container">
+    <h1 style="text-align: center; color: #ffffff; font-size: 2.5rem; letter-spacing: 3px;">JUSTDONTCRY STYLE</h1>
+    <p class="subtitle">LISTNAME JUSTDONTCRY</p>
+
+    <h2 class="category-title">OWNER</h2>
+    <div class="list-grid">
+        <div class="card">
+            <div class="card-content">
+                <img src=https://media.discordapp.net/attachments/1492851452937375828/1501904365361958992/file_00000000d314720bbe42c552f99da10a.png?ex=69fdc4f0&is=69fc7370&hm=e2ec48fb2b36458930b6744277fc0c9339af3aabedaccd82e582435b82a93802&=&format=webp&quality=lossless&width=662&height=662 alt"owner">
+                <h3>NONGBIGZEE JUSTDONTCRY</h3>
+                <p>Founder / OWNER</p>
+                <span class="role-badge">Level: FOUNDER</span>
+            </div>
+        </div>
+    </div>
+
+    <h2 class="category-title">KING</h2>
+    <div class="list-grid">
+        <div class="card">
+            <div class="card-content">
+                <img src=https://media.discordapp.net/attachments/1492851452937375828/1501904365361958992/file_00000000d314720bbe42c552f99da10a.png?ex=69fdc4f0&is=69fc7370&hm=e2ec48fb2b36458930b6744277fc0c9339af3aabedaccd82e582435b82a93802&=&format=webp&quality=lossless&width=662&height=662 alt"king">
+                <h3>KHAWTANG JUSTDONTCRY</h3>
+                <p>FOUNDER</p>
+                <span class="role-badge">KING RANK</span>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-content">
+                <img src=https://media.discordapp.net/attachments/1492851452937375828/1501904365361958992/file_00000000d314720bbe42c552f99da10a.png?ex=69fdc4f0&is=69fc7370&hm=e2ec48fb2b36458930b6744277fc0c9339af3aabedaccd82e582435b82a93802&=&format=webp&quality=lossless&width=662&height=662 alt"king">
+                <h3>ALAN JUSTDONTCRY</h3>
+                <p>FOUNDER</p>
+                <span class="role-badge">KING Rank</span>
+            </div>
+        </div>
+    </div>
+
+    <h2 class="category-title">MEMBER</h2>
+    <div class="list-grid">
+        <div class="card">
+            <div class="card-content">
+                <img src=https://media.discordapp.net/attachments/1492851452937375828/1501904365361958992/file_00000000d314720bbe42c552f99da10a.png?ex=69fdc4f0&is=69fc7370&hm=e2ec48fb2b36458930b6744277fc0c9339af3aabedaccd82e582435b82a93802&=&format=webp&quality=lossless&width=662&height=662 alt"member">
+                <h3>MO JUSTDONTCRY</h3>
+                <p>Member</p>
+                <span class="role-badge">MEMNER</span>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-content">
+                <img src=https://media.discordapp.net/attachments/1492851452937375828/1501904365361958992/file_00000000d314720bbe42c552f99da10a.png?ex=69fdc4f0&is=69fc7370&hm=e2ec48fb2b36458930b6744277fc0c9339af3aabedaccd82e582435b82a93802&=&format=webp&quality=lossless&width=662&height=662 alt"member">
+                <h3>CHAYUT JUSTDONTCRY</h3>
+                <p>Member</p>
+                <span class="role-badge">MEMBER</span>
+            </div>
+        </div>
+        <div class="card">
+            <div class="card-content">
+                <img src=https://media.discordapp.net/attachments/1492851452937375828/1501904365361958992/file_00000000d314720bbe42c552f99da10a.png?ex=69fdc4f0&is=69fc7370&hm=e2ec48fb2b36458930b6744277fc0c9339af3aabedaccd82e582435b82a93802&=&format=webp&quality=lossless&width=662&height=662 alt"member">
+                <h3>Fatez JUSTDONTCRY</h3>
+                <p>Member</p>
+                <span class="role-badge">Member</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
